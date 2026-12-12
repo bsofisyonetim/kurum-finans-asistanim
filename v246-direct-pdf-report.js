@@ -171,7 +171,7 @@
     const controller = new AbortController();
     const timer = setTimeout(()=>controller.abort(),5000);
     try{
-      const response = await fetch('./bs-budget-mark-v194.svg?v=195',{cache:'force-cache',signal:controller.signal});
+      const response = await fetch('./bs-finans-mark-v291.svg?v=291',{cache:'force-cache',signal:controller.signal});
       if(!response.ok) return '';
       const svg = await response.text();
       return /<svg[\s>]/i.test(svg) ? svg : '';

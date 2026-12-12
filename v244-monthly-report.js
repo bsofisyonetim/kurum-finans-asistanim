@@ -126,7 +126,7 @@
     const orgName = state?.budget?.orgName || 'BS Ofis';
     const created = new Date();
     const reportNo = `BSF-${month.replace('-','')}-${String(created.getDate()).padStart(2,'0')}${String(created.getHours()).padStart(2,'0')}${String(created.getMinutes()).padStart(2,'0')}`;
-    const logoUrl = new URL('bs-budget-mark-v194.svg?v=195', location.href).href;
+    const logoUrl = new URL('bs-finans-mark-v291.svg?v=291', location.href).href;
 
     const incomeRows = d.incomes.length ? d.incomes.map(g => `
       <tr>

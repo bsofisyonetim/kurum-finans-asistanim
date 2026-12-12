@@ -15,7 +15,7 @@
 
 /* İlk boyamada yalnız final header mark görünür. */
 .app-shell > .topbar .bs-brand-mark{
-  content:url('./bs-budget-header-mark-v256.svg?v=257')!important;
+  content:url('./bs-finans-mark-v291.svg?v=291')!important;
 }
 
 /* V259.3: Üst bar ve alt sekme aynı floating bar standardında. */

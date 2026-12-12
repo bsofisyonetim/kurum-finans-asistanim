@@ -4064,7 +4064,7 @@ if(
 if('serviceWorker' in navigator){
   navigator.serviceWorker
     .register(
-      './sw.js?v=290',
+      './sw.js?v=291',
       {updateViaCache:'none'}
     )
     .then(reg=>reg.update())

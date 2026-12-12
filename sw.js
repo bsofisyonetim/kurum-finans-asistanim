@@ -1,13 +1,13 @@
-// V290 — PDF indirme ve hata kurtarma
-const CACHE='bs-ofis-butce-v290-pdf-recovery-20261127';
+// V291 — BS Finans marka görselleri
+const CACHE='bs-ofis-butce-v291-finans-brand-20261212';
 const ASSETS=[
-  './?v=290',
-  './index.html?v=290',
+  './?v=291',
+  './index.html?v=291',
   './styles.css?v=219',
-  './v247-design-system.css?v=247',
-  './v283-ui-bundle.css?v=285',
-  './app.js?v=290',
-  './core-compat.js?v=288',
+  './v247-design-system.css?v=291',
+  './v283-ui-bundle.css?v=291',
+  './app.js?v=291',
+  './core-compat.js?v=291',
   './v265-shared-finance-access.js?v=287',
   './v258-education-income-sync.js?v=287',
   './v2584-income-themes.js?v=2584',
@@ -18,7 +18,7 @@ const ASSETS=[
   './v175-ui.js?v=288',
   './v176-ui.js?v=218',
   './v177-ui.js?v=281',
-  './v178-ui.js?v=290',
+  './v178-ui.js?v=291',
   './v2611-cash-flow-detail.js?v=2611',
   './v179-ui.js?v=281',
   './ui.js?v=281',
@@ -39,15 +39,12 @@ const ASSETS=[
   './v26122-cloud-bootstrap.js?v=287',
   './v241-payment-modal-scroll-lock.js?v=241',
   './v242-payment-save-ui.js?v=242',
-  './v244-monthly-report.js?v=289',
-  './v246-direct-pdf-report.js?v=290',
-  './manifest.webmanifest?v=257',
-  './bs-budget-app-icon-v256.svg?v=257',
-  './bs-budget-header-mark-v256.svg?v=257',
-  './bs-budget-horizontal-logo-v256.svg?v=257',
-  './bs-budget-horizontal-logo-v256-mono-dark.svg?v=257',
-  './bs-budget-horizontal-logo-v256-mono-white.svg?v=257',
-  './bs-budget-mark-v194.svg?v=195'
+  './v244-monthly-report.js?v=291',
+  './v246-direct-pdf-report.js?v=291',
+  './manifest.webmanifest?v=291',
+  './bs-finans-icon-v291.svg?v=291',
+  './bs-finans-mark-v291.svg?v=291',
+  './bs-finans-logo-v291.svg?v=291',
 ];
 
 self.addEventListener('install',event => {
@@ -93,7 +90,7 @@ self.addEventListener('fetch',event => {
       const hit=await cache.match(request);
       if(hit) return hit;
       if(isNavigation){
-        const shell=await cache.match('./?v=290') || await cache.match('./index.html?v=290');
+        const shell=await cache.match('./?v=291') || await cache.match('./index.html?v=291');
         if(shell) return shell;
       }
       return new Response('Çevrimdışı: dosya kullanılamıyor.',{

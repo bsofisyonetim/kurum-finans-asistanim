@@ -397,19 +397,19 @@ html:not(.bs-startup-ready) body::after{
   content:"";
   position:fixed;
   left:50%;
-  top:calc(50% - 94px);
+  top:calc(50% - 30px);
   z-index:2147483647;
-  width:92px;
-  height:92px;
+  width:236px;
+  height:170px;
   transform:translate(-50%,-50%);
-  border-radius:23px;
-  background:url("bs-budget-app-icon-v256.svg?v=257") center/contain no-repeat;
-  filter:drop-shadow(0 12px 24px rgba(11,31,58,.14));
+  border-radius:0;
+  background:url("bs-finans-logo-v291.svg?v=291") center/contain no-repeat;
+  filter:none;
   pointer-events:none;
   animation:bs-startup-gate-fallback .15s linear 8s forwards;
 }
 html:not(.bs-startup-ready)::before{
-  content:"BS Ofis";
+  content:none;
   position:fixed;
   left:50%;
   top:calc(50% + 5px);
@@ -431,7 +431,7 @@ html:not(.bs-startup-ready)::after{
   content:"Veriler hazırlanıyor…";
   position:fixed;
   left:50%;
-  top:calc(50% + 38px);
+  top:calc(50% + 72px);
   z-index:2147483647;
   transform:translate(-50%,-50%);
   color:#64748B;
@@ -448,10 +448,10 @@ html:not(.bs-startup-ready)::after{
 }
 @media(max-width:420px){
   html:not(.bs-startup-ready) body::after{
-    width:86px;
-    height:86px;
-    top:calc(50% - 90px);
-    border-radius:22px;
+    width:218px;
+    height:157px;
+    top:calc(50% - 30px);
+    border-radius:0;
   }
   html:not(.bs-startup-ready)::before{font-size:21px}
   html:not(.bs-startup-ready)::after{font-size:12.5px}

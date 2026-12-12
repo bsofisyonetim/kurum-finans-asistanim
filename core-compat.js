@@ -163,13 +163,13 @@
   }
 
   function installBrandAssets(){
-    const iconHref = './bs-budget-app-icon-v256.svg?v=257';
-    const headerHref = './bs-budget-header-mark-v256.svg?v=257';
+    const iconHref = './bs-finans-icon-v291.svg?v=291';
+    const headerHref = './bs-finans-mark-v291.svg?v=291';
 
     const mark = document.querySelector('.bs-brand-mark');
     if(mark){
       mark.src = headerHref;
-      mark.alt = 'BS Ofis';
+      mark.alt = 'BS Finans';
       mark.width = 44;
       mark.height = 44;
     }
@@ -190,7 +190,7 @@
     });
 
     const manifest = document.querySelector('link[rel="manifest"]');
-    if(manifest) manifest.href = './manifest.webmanifest?v=257';
+    if(manifest) manifest.href = './manifest.webmanifest?v=291';
   }
 
   function installManualSpecialLessonGuard(){
